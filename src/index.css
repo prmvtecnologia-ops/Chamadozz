@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --amber: #E8A020;
+  --amber-dark: #C4841A;
+  --amber-light: #FEF9EC;
+  --amber-border: #F5C842;
+  --bg: #F7F6F2;
+  --surface: #FFFFFF;
+  --surface-2: #F3F2EE;
+  --border: #E5E4DF;
+  --border-strong: #D4D3CE;
+  --text: #1A1A18;
+  --text-2: #5A5A56;
+  --text-3: #9A9994;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,.08), 0 2px 4px rgba(0,0,0,.04);
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: inherit; cursor: pointer; }
+input, select, textarea { font-family: inherit; }

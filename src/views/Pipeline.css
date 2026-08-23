@@ -1,0 +1,99 @@
+.pipeline-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stat-label { font-size: 11px; color: var(--text-3); font-weight: 500; text-transform: uppercase; letter-spacing: .4px; }
+.stat-val   { font-size: 18px; font-weight: 600; color: var(--text); }
+
+.pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  min-height: 420px;
+  align-items: start;
+}
+
+.pipeline-col {
+  border-radius: var(--radius-lg);
+  border: 1px solid transparent;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.col-aguardando { background: #FEF9EC; border-color: #F5C842; }
+.col-aprovado   { background: #EEF9F2; border-color: #82D9A1; }
+.col-fila       { background: #FEFCE8; border-color: #FACC15; }
+.col-rejeitado  { background: #FEF2F2; border-color: #FCA5A5; }
+
+.col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.col-title { font-size: 13px; font-weight: 600; color: var(--text); }
+.col-count {
+  background: rgba(255,255,255,.7);
+  border-radius: 20px;
+  padding: 1px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-2);
+}
+.col-body { display: flex; flex-direction: column; gap: 8px; min-height: 60px; }
+.col-empty {
+  font-size: 13px;
+  color: var(--text-3);
+  text-align: center;
+  padding: 28px 0;
+}
+
+/* Ticket card */
+.ticket {
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  cursor: pointer;
+  transition: box-shadow .15s, transform .1s;
+}
+.ticket:hover { box-shadow: var(--shadow-sm); transform: translateY(-1px); }
+.ticket-viagem   { border-left-color: var(--amber); }
+.ticket-reembolso{ border-left-color: #3B82F6; }
+.ticket-pagamento{ border-left-color: #10B981; }
+
+.ticket-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.ticket-id    { font-size: 11px; color: var(--text-3); font-family: monospace; }
+.ticket-val   { font-size: 13px; font-weight: 600; color: var(--text); }
+.ticket-title { font-size: 14px; font-weight: 500; margin-bottom: 8px; line-height: 1.3; }
+.ticket-tags  { display: flex; gap: 5px; flex-wrap: wrap; }
+.tag-sankhya  { background: #EEF9F2; color: #065F46; border-color: #82D9A1; }
+
+@media (max-width: 900px) {
+  .pipeline-grid  { grid-template-columns: repeat(2, 1fr); }
+  .pipeline-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .pipeline-grid  { grid-template-columns: 1fr; }
+  .pipeline-stats { grid-template-columns: repeat(2, 1fr); }
+}

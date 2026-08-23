@@ -1,0 +1,86 @@
+.config-root { max-width: 580px; }
+
+.config-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.config-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.config-card-danger .config-card-title { color: #991B1B; }
+
+.config-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+}
+.config-row-info { flex: 1; }
+.config-label { font-size: 13px; font-weight: 500; }
+.config-sub   { font-size: 12px; color: var(--text-3); margin-top: 2px; line-height: 1.4; }
+.config-divider { height: 1px; background: var(--border); margin: 0 -20px; }
+
+.config-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  font-size: 12px;
+  color: var(--text);
+  background: var(--surface-2);
+  margin-top: 8px;
+  outline: none;
+  font-family: monospace;
+}
+.config-input:focus { border-color: var(--amber); box-shadow: 0 0 0 3px rgba(232,160,32,.12); }
+
+/* Toggle */
+.toggle-wrap {
+  flex-shrink: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+.toggle-wrap input { display: none; }
+.toggle-track {
+  width: 38px; height: 22px;
+  border-radius: 11px;
+  background: var(--border-strong);
+  position: relative;
+  transition: background .2s;
+}
+.toggle-wrap input:checked + .toggle-track { background: var(--amber); }
+.toggle-thumb {
+  position: absolute;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  top: 3px; left: 3px;
+  transition: left .2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+.toggle-wrap input:checked + .toggle-track .toggle-thumb { left: 19px; }
+
+/* Payload */
+.payload-preview {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  font-size: 11px;
+  font-family: monospace;
+  color: var(--text-2);
+  overflow-x: auto;
+  white-space: pre;
+  line-height: 1.6;
+}
+
+.config-actions { display: flex; justify-content: flex-end; }
